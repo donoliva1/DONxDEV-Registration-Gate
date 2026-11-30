@@ -1,0 +1,7 @@
+fx_version 'cerulean'
+game 'gta5'
+author 'DONxDEV'
+description 'DONxDEV FiveM Web Registration Gate'
+version '1.0.0'
+server_only 'yes'
+server_script 'server.lua'
